@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Frame Extractor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Video Frame Extractor</h1>
+        <div class="upload-section">
+            <input type="file" id="videoInput" accept="video/*">
+            <label for="videoInput" class="upload-btn">Choose Video File</label>
+        </div>
+        
+        <video id="videoPlayer" style="display: none;"></video>
+        
+        <div id="results" class="results" style="display: none;">
+            <div class="frame-container">
+                <h3>First Frame</h3>
+                <canvas id="firstFrameCanvas"></canvas>
+                <button id="downloadFirst" class="download-btn">Download First Frame</button>
+            </div>
+            
+            <div class="frame-container">
+                <h3>Last Frame</h3>
+                <canvas id="lastFrameCanvas"></canvas>
+                <button id="downloadLast" class="download-btn">Download Last Frame</button>
+            </div>
+        </div>
+        
+        <div id="loading" style="display: none;">Processing video...</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
